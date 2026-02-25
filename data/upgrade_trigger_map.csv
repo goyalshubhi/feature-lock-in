@@ -1,0 +1,93 @@
+company,industry,user_type,scenario,current_tier,required_tier,price_jump_monthly,feature_unlocked,urgency_level,days_to_hit_limit_freelancer,days_to_hit_limit_small_team
+Notion,Productivity,Small Team,Team hits 1000-block trial limit while building shared wiki,Free,Plus,10,Unlimited team blocks,Critical,7,2
+Notion,Productivity,Freelancer,Client project needs file upload larger than 5MB,Free,Plus,10,Unlimited file uploads,Critical,15,5
+Notion,Productivity,Small Team,Team needs to recover page deleted 10 days ago,Free,Plus,10,30-day page history,High,30,10
+Notion,Productivity,Small Team,Manager needs to control who can edit sensitive docs,Plus,Business,10,Advanced page permissions,High,90,30
+Notion,Productivity,Company,Company mandates SSO login for all tools,Plus,Business,10,SAML SSO,Critical,1,1
+Notion,Productivity,Company,Team needs to roll back page from 45 days ago,Plus,Business,10,90-day page history,Medium,60,45
+Notion,Productivity,Small Team,AI writing features needed for content team,Plus,Business,20,Full Notion AI,Medium,30,14
+ClickUp,Productivity,Freelancer,Gantt chart uses exhausted after 100 project views,Free,Unlimited,7,Unlimited Gantt charts,Critical,20,7
+ClickUp,Productivity,Small Team,Team exceeds 100MB storage adding design files,Free,Unlimited,7,Unlimited storage,High,14,5
+ClickUp,Productivity,Small Team,Need automations beyond 100 actions per month,Free,Unlimited,7,1000 automations/mo,High,21,7
+ClickUp,Productivity,Small Team,Team needs advanced automation rules (>1000/mo),Unlimited,Business,5,10000 automations/mo,High,60,20
+ClickUp,Productivity,Small Team,Project lead needs to manage team workload,Unlimited,Business,5,Workload management,Medium,90,30
+ClickUp,Productivity,Company,IT requires SSO for all employees,Unlimited,Business,5,Google SSO,Critical,1,1
+Asana,Productivity,Freelancer,Client project needs timeline view for deadline tracking,Free,Starter,10.99,Timeline view,Critical,3,1
+Asana,Productivity,Small Team,Team outgrows 10-user limit,Free,Starter,10.99,Unlimited users,Critical,5,1
+Asana,Productivity,Small Team,Workflows need automation (even basic rules),Free,Starter,10.99,25000 automations/mo,Critical,7,2
+Asana,Productivity,Small Team,Need to manage cross-team portfolios,Starter,Advanced,14,Portfolios,High,90,30
+Asana,Productivity,Small Team,Team needs time tracking for billing,Starter,Advanced,14,Time tracking,High,60,20
+Monday.com,Productivity,Solo,Need to add a 3rd team member,Free,Basic,27,3+ users,Critical,1,1
+Monday.com,Productivity,Small Team,Project needs Timeline/Gantt view,Free,Standard,12,Timeline view,Critical,5,2
+Monday.com,Productivity,Small Team,Need any automation capability,Basic,Standard,3,250 automations/mo,Critical,30,7
+Monday.com,Productivity,Small Team,Hit 250 automation actions in a busy month,Standard,Pro,7,25000 automations/mo,High,90,30
+Monday.com,Productivity,Small Team,Need private boards for sensitive projects,Standard,Pro,7,Private boards,High,60,20
+Airtable,Productivity,Solo,Base exceeds 1000 records,Free,Team,20,50000 records,Critical,7,2
+Airtable,Productivity,Freelancer,Need Gantt/timeline view for project tracking,Free,Team,20,Gantt view,Critical,10,3
+Airtable,Productivity,Small Team,Need automations beyond 100 runs/mo,Free,Team,20,25000 automations/mo,Critical,14,5
+Airtable,Productivity,Small Team,Need SSO for company compliance,Team,Business,25,SAML SSO,Critical,1,1
+Trello,Productivity,Small Team,Team exceeds 10-board limit,Free,Standard,5,Unlimited boards,Critical,14,5
+Trello,Productivity,Freelancer,Butler automation hits 250-command limit,Free,Standard,5,1000 automations/mo,High,21,7
+Trello,Productivity,Small Team,Project needs Timeline/Gantt view,Standard,Premium,5,Timeline view,High,45,15
+Trello,Productivity,Small Team,Need unlimited workspace collaborators,Standard,Premium,5,Unlimited collaborators,Medium,60,20
+Slack,Communication,Freelancer,Can't find message from 3 months ago,Free,Pro,7.25,Unlimited message history,Critical,90,30
+Slack,Communication,Small Team,Team needs more than 10 app integrations,Free,Pro,7.25,Unlimited integrations,Critical,30,10
+Slack,Communication,Small Team,Team needs group video calls,Free,Pro,7.25,Group calls,Critical,7,2
+Slack,Communication,Company,Company mandates SAML SSO,Pro,Business+,7.75,SAML SSO,Critical,1,1
+Slack,Communication,Company,Legal team needs data export for compliance,Pro,Business+,7.75,Data exports,Critical,1,1
+Slack,Communication,Company,SLA guarantee required for operations,Pro,Business+,7.75,99.99% uptime SLA,Critical,1,1
+Zoom,Communication,Solo,Group call cut off at 40 minutes mid-meeting,Free,Pro,13.33,30-hour meetings,Critical,1,1
+Zoom,Communication,Freelancer,Need to record and share client calls,Free,Pro,13.33,Cloud recording (5GB),Critical,1,1
+Zoom,Communication,Company,Need SSO for employee accounts,Pro,Business,5,Single sign-on,Critical,1,1
+Zoom,Communication,Small Team,Meeting needs 150+ participants,Pro,Business,5,300 participant cap,High,30,10
+Canva,Design,Freelancer,Design requires premium stock photo,Free,Pro,15,100M+ premium assets,Critical,1,1
+Canva,Design,Freelancer,Need to remove image background,Free,Pro,15,Background remover,Critical,3,1
+Canva,Design,Freelancer,Exporting in wrong size — need Magic Resize,Free,Pro,15,Magic Resize,High,7,2
+Canva,Design,Small Team,Team needs shared brand kit,Pro,Teams,0,Brand kit controls,High,30,10
+Canva,Design,Small Team,Need design approvals before publishing,Free,Teams,30,Design approval workflows,High,14,5
+Canva,Design,Small Team,Team needs shared admin controls,Free,Teams,30,Admin permissions,High,7,2
+Figma,Design,Freelancer,Hit 3-file limit on free plan,Free,Professional,15,Unlimited files,Critical,7,2
+Figma,Design,Freelancer,Lost work because version history expired after 30 days,Free,Professional,15,Unlimited version history,Critical,30,10
+Figma,Design,Small Team,Design team needs shared component library,Free,Professional,15,Team libraries,Critical,3,1
+Figma,Design,Company,Need design system with branching,Professional,Organization,30,Design system branching,High,60,20
+Figma,Design,Company,Need org-wide shared component libraries,Professional,Organization,30,Org-wide libraries,High,30,10
+Figma,Design,Company,SSO required for design team,Professional,Organization,30,SSO support,Critical,1,1
+HubSpot,CRM,Solo,Need to send email campaign (not 1:1),Free,Starter,15,1000 marketing contacts,Critical,1,1
+HubSpot,CRM,Freelancer,HubSpot branding on client emails looks unprofessional,Free,Starter,15,Remove branding,Critical,1,1
+HubSpot,CRM,Small Team,Need automated welcome email sequence,Free,Starter,15,Email automation,Critical,3,1
+HubSpot,CRM,Small Team,Need A/B test email campaigns,Free,Starter,15,A/B testing,High,14,5
+HubSpot,CRM,Company,Sales team needs lead scoring,Starter,Professional,875,Lead scoring,High,30,10
+HubSpot,CRM,Company,Need custom reports for exec review,Starter,Professional,875,Custom reporting,Critical,14,5
+HubSpot,CRM,Company,Need API integration with other systems,Starter,Professional,875,API access,Critical,7,2
+Mailchimp,Marketing,Solo,Contact list exceeds 500,Free,Essentials,13,500+ contact tier,Critical,30,7
+Mailchimp,Marketing,Freelancer,Client needs automated email welcome sequence,Free,Essentials,13,Basic automation,Critical,1,1
+Mailchimp,Marketing,Freelancer,Need to remove Mailchimp branding for client,Free,Essentials,13,Remove branding,Critical,1,1
+Mailchimp,Marketing,Small Team,Need advanced multi-step automation flows,Essentials,Standard,7,Advanced automations,High,60,20
+Mailchimp,Marketing,Small Team,Need behavioral targeting (clicked links etc),Essentials,Standard,7,Behavioral targeting,High,45,15
+Mailchimp,Marketing,Company,Audience segmentation needs advanced filters,Standard,Premium,330,Advanced segmentation,High,90,30
+Mailchimp,Marketing,Company,Need comparative reporting across campaigns,Standard,Premium,330,Comparative reporting,Medium,120,45
+ChatGPT,AI Assistant,Solo,Hit GPT-4o message cap mid-work session,Free,Plus,20,Extended message limits,Critical,1,1
+ChatGPT,AI Assistant,Freelancer,Need consistent GPT-4o access for client work — free keeps throttling,Free,Plus,20,GPT-4o full access,Critical,3,1
+ChatGPT,AI Assistant,Freelancer,Need o1 reasoning model for complex analysis,Free,Plus,20,o1 reasoning access,Critical,5,2
+ChatGPT,AI Assistant,Small Team,Need to share workspace with colleagues,Plus,Business,10,Shared workspace,High,14,5
+ChatGPT,AI Assistant,Company,Legal requires data not used for AI training,Plus,Business,10,Data privacy guarantee,Critical,1,1
+ChatGPT,AI Assistant,Company,IT mandates SAML SSO for all tools,Plus,Business,10,SAML SSO + MFA,Critical,1,1
+ChatGPT,AI Assistant,Company,Need audit trail for AI usage,Business,Enterprise,0,Custom data retention,High,30,10
+Claude,AI Assistant,Solo,Daily message limit hit by mid-afternoon doing research,Free,Pro,20,5x more usage,Critical,1,1
+Claude,AI Assistant,Freelancer,Need Claude Opus for high-stakes client writing,Free,Pro,20,Claude Opus access,Critical,3,1
+Claude,AI Assistant,Freelancer,Need Projects to organize multiple client contexts,Free,Pro,20,Projects feature,High,7,2
+Claude,AI Assistant,Small Team,Need shared Projects across team members,Pro,Team,10,Shared team Projects,High,14,5
+Claude,AI Assistant,Company,Legal requires data-not-used-for-training guarantee,Pro,Team,10,Data not used for training,Critical,1,1
+Claude,AI Assistant,Company,IT requires SSO for employee accounts,Team,Enterprise,0,SAML SSO,Critical,1,1
+Perplexity,AI Assistant,Solo,Hit 5 Pro search limit doing research,Free,Pro,20,300+ Pro searches/day,Critical,1,1
+Perplexity,AI Assistant,Freelancer,Need advanced models (GPT-4o / Claude) for quality answers,Free,Pro,20,Advanced model choice,Critical,3,1
+Perplexity,AI Assistant,Freelancer,Need to upload multiple PDFs for research project,Free,Pro,20,Unlimited file uploads,High,7,2
+Perplexity,AI Assistant,Small Team,Need shared research Spaces for team,Pro,Enterprise Pro,20,Shared Spaces,High,14,5
+Perplexity,AI Assistant,Company,Legal requires data not used for training,Pro,Enterprise Pro,20,Data not used for training,Critical,1,1
+Perplexity,AI Assistant,Company,IT requires SSO login for all employees,Pro,Enterprise Pro,20,Identity provider SSO,Critical,1,1
+Gemini,AI Assistant,Solo,Hit daily query cap while researching,Free,AI Pro,19.99,Higher query limits,Critical,1,1
+Gemini,AI Assistant,Freelancer,Need Gemini 2.5 Pro for complex reasoning tasks,Free,AI Pro,19.99,Gemini 2.5 Pro full access,Critical,3,1
+Gemini,AI Assistant,Freelancer,Need Deep Research for competitive analysis,Free,AI Pro,19.99,Deep Research,Critical,5,2
+Gemini,AI Assistant,Small Team,Need Gemini fully integrated in Gmail and Docs for team,AI Pro,Workspace Business,0,Full Workspace integration,High,14,5
+Gemini,AI Assistant,Company,Legal requires data not used to train Google models,Free,Workspace Business,14,Data not used for training,Critical,1,1
+Gemini,AI Assistant,Company,IT needs admin controls over employee AI usage,AI Pro,Workspace Business,0,Admin controls for AI,High,7,3

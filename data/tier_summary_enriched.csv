@@ -1,0 +1,66 @@
+company,industry,tier,tier_order,price_monthly,total_features,essential_features,avg_feature_weight,total_feature_weight,prev_price,prev_features,price_increase_pct,feature_increase_pct,value_density,cumulative_weight,cumulative_value_density
+Airtable,Productivity,Free,1,0.0,4,4,3.25,13,,,,,,13,
+Airtable,Productivity,Team,2,20.0,4,4,4.0,16,0.0,4.0,,0.0,0.8,29,1.45
+Airtable,Productivity,Business,3,45.0,4,4,4.25,17,20.0,4.0,125.0,0.0,0.378,46,1.022
+Airtable,Productivity,Enterprise,4,0.0,2,2,5.0,10,45.0,4.0,-100.0,-50.0,,56,
+Asana,Productivity,Free,1,0.0,5,5,3.4,17,,,,,,17,
+Asana,Productivity,Starter,2,10.99,6,6,4.0,24,0.0,5.0,,20.0,2.184,41,3.731
+Asana,Productivity,Advanced,3,24.99,5,4,4.0,20,10.99,6.0,127.4,-16.7,0.8,61,2.441
+Asana,Productivity,Enterprise,4,0.0,4,2,3.75,15,24.99,5.0,-100.0,-20.0,,76,
+Canva,Design,Free,1,0.0,5,4,3.2,16,,,,,,16,
+Canva,Design,Pro,2,15.0,6,4,3.5,21,0.0,5.0,,20.0,1.4,37,2.467
+Canva,Design,Teams,3,10.0,4,4,4.0,16,15.0,6.0,-33.3,-33.3,1.6,53,5.3
+Canva,Design,Enterprise,4,0.0,3,2,3.67,11,10.0,4.0,-100.0,-25.0,,64,
+ChatGPT,AI Assistant,Free,1,0.0,5,5,3.6,18,,,,,,18,
+ChatGPT,AI Assistant,Plus,2,20.0,6,4,4.17,25,0.0,5.0,,20.0,1.25,43,2.15
+ChatGPT,AI Assistant,Business,3,30.0,6,6,4.17,25,20.0,6.0,50.0,0.0,0.833,68,2.267
+ChatGPT,AI Assistant,Enterprise,4,0.0,5,4,4.4,22,30.0,6.0,-100.0,-16.7,,90,
+Claude,AI Assistant,Free,1,0.0,5,5,3.8,19,,,,,,19,
+Claude,AI Assistant,Pro,2,20.0,6,5,4.0,24,0.0,5.0,,20.0,1.2,43,2.15
+Claude,AI Assistant,Team,3,30.0,5,5,4.6,23,20.0,6.0,50.0,-16.7,0.767,66,2.2
+Claude,AI Assistant,Enterprise,4,0.0,5,4,4.2,21,30.0,5.0,-100.0,0.0,,87,
+ClickUp,Productivity,Free,1,0.0,5,4,3.6,18,,,,,,18,
+ClickUp,Productivity,Unlimited,2,7.0,5,4,3.4,17,0.0,5.0,,0.0,2.429,35,5.0
+ClickUp,Productivity,Business,3,12.0,6,4,3.5,21,7.0,5.0,71.4,20.0,1.75,56,4.667
+ClickUp,Productivity,Enterprise,4,0.0,4,3,4.0,16,12.0,6.0,-100.0,-33.3,,72,
+Figma,Design,Free,1,0.0,5,4,3.8,19,,,,,,19,
+Figma,Design,Professional,2,15.0,5,4,4.2,21,0.0,5.0,,0.0,1.4,40,2.667
+Figma,Design,Organization,3,45.0,5,4,4.2,21,15.0,5.0,200.0,0.0,0.467,61,1.356
+Figma,Design,Enterprise,4,90.0,4,3,4.0,16,45.0,5.0,100.0,-20.0,0.178,77,0.856
+Gemini,AI Assistant,Free,1,0.0,5,5,3.8,19,,,,,,19,
+Gemini,AI Assistant,AI Pro,2,19.99,6,3,3.5,21,0.0,5.0,,20.0,1.051,40,2.001
+Gemini,AI Assistant,Workspace Business,3,14.0,5,5,4.4,22,19.99,6.0,-30.0,-16.7,1.571,62,4.429
+Gemini,AI Assistant,Enterprise,4,0.0,4,3,4.25,17,14.0,5.0,-100.0,-20.0,,79,
+HubSpot,CRM,Free,1,0.0,6,4,3.33,20,,,,,,20,
+HubSpot,CRM,Starter,2,15.0,5,4,4.0,20,0.0,6.0,,-16.7,1.333,40,2.667
+HubSpot,CRM,Professional,3,890.0,6,5,4.5,27,15.0,5.0,5833.3,20.0,0.03,67,0.075
+HubSpot,CRM,Enterprise,4,3600.0,4,4,5.0,20,890.0,6.0,304.5,-33.3,0.006,87,0.024
+Mailchimp,Marketing,Free,1,0.0,5,4,3.4,17,,,,,,17,
+Mailchimp,Marketing,Essentials,2,13.0,4,3,3.25,13,0.0,5.0,,-20.0,1.0,30,2.308
+Mailchimp,Marketing,Standard,3,20.0,5,2,3.0,15,13.0,4.0,53.8,25.0,0.75,45,2.25
+Mailchimp,Marketing,Premium,4,350.0,5,2,3.2,16,20.0,5.0,1650.0,0.0,0.046,61,0.174
+Monday.com,Productivity,Free,1,0.0,3,3,3.33,10,,,,,,10,
+Monday.com,Productivity,Basic,2,9.0,3,2,3.33,10,0.0,3.0,,0.0,1.111,20,2.222
+Monday.com,Productivity,Standard,3,12.0,5,5,3.8,19,9.0,3.0,33.3,66.7,1.583,39,3.25
+Monday.com,Productivity,Pro,4,19.0,5,3,3.6,18,12.0,5.0,58.3,0.0,0.947,57,3.0
+Monday.com,Productivity,Enterprise,5,0.0,3,3,5.0,15,19.0,5.0,-100.0,-40.0,,72,
+Notion,Productivity,Free,1,0.0,7,6,3.29,23,,,,,,23,
+Notion,Productivity,Plus,2,10.0,5,3,3.4,17,0.0,7.0,,-28.6,1.7,40,4.0
+Notion,Productivity,Business,3,20.0,5,4,4.2,21,10.0,5.0,100.0,0.0,1.05,61,3.05
+Notion,Productivity,Enterprise,4,0.0,4,3,4.0,16,20.0,5.0,-100.0,-20.0,,77,
+Perplexity,AI Assistant,Free,1,0.0,5,5,3.8,19,,,,,,19,
+Perplexity,AI Assistant,Pro,2,20.0,5,3,3.6,18,0.0,5.0,,0.0,0.9,37,1.85
+Perplexity,AI Assistant,Enterprise Pro,3,40.0,6,6,4.67,28,20.0,5.0,100.0,20.0,0.7,65,1.625
+Perplexity,AI Assistant,Enterprise Max,4,325.0,4,2,3.5,14,40.0,6.0,712.5,-33.3,0.043,79,0.243
+Slack,Communication,Free,1,0.0,4,4,4.25,17,,,,,,17,
+Slack,Communication,Pro,2,7.25,5,4,4.4,22,0.0,4.0,,25.0,3.034,39,5.379
+Slack,Communication,Business+,3,15.0,6,5,4.33,26,7.25,5.0,106.9,20.0,1.733,65,4.333
+Slack,Communication,Enterprise+,4,0.0,4,2,4.0,16,15.0,6.0,-100.0,-33.3,,81,
+Trello,Productivity,Free,1,0.0,3,3,3.67,11,,,,,,11,
+Trello,Productivity,Standard,2,5.0,4,3,3.25,13,0.0,3.0,,33.3,2.6,24,4.8
+Trello,Productivity,Premium,3,10.0,4,4,3.75,15,5.0,4.0,100.0,0.0,1.5,39,3.9
+Trello,Productivity,Enterprise,4,17.5,3,2,3.67,11,10.0,4.0,75.0,-25.0,0.629,50,2.857
+Zoom,Communication,Free,1,0.0,4,3,3.5,14,,,,,,14,
+Zoom,Communication,Pro,2,13.33,4,3,3.75,15,0.0,4.0,,0.0,1.125,29,2.176
+Zoom,Communication,Business,3,18.32,5,3,3.4,17,13.33,4.0,37.4,25.0,0.928,46,2.511
+Zoom,Communication,Enterprise,4,0.0,3,1,3.0,9,18.32,5.0,-100.0,-40.0,,55,

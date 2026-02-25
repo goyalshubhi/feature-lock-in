@@ -1,0 +1,304 @@
+company,industry,tier,tier_order,price_monthly,seats_included,storage_gb,api_calls_monthly,automations_monthly,feature_name,feature_category,is_essential,tier_where_unlocked,feature_weight,is_custom_priced,pricing_note
+Notion,Productivity,Free,1,0.0,1,0.0,0,0,Unlimited blocks (personal),Core,True,Free,4,False,per user/month
+Notion,Productivity,Free,1,0.0,1,0.0,0,0,Unlimited pages,Core,True,Free,4,False,per user/month
+Notion,Productivity,Free,1,0.0,1,0.0,0,0,Basic templates,Core,False,Free,2,False,per user/month
+Notion,Productivity,Free,1,0.0,1,0.0,0,0,Collaborator limit (10 guests),Collaboration,True,Free,3,False,per user/month
+Notion,Productivity,Free,1,0.0,1,0.0,0,0,7-day page history,Version Control,True,Free,3,False,per user/month
+Notion,Productivity,Free,1,0.0,1,0.0,0,0,5MB file upload limit,Storage,True,Free,3,False,per user/month
+Notion,Productivity,Free,1,0.0,1,0.0,0,0,1000 block trial (team spaces),Collaboration,True,Free,4,False,per user/month
+Notion,Productivity,Plus,2,10.0,1,0.0,0,0,Unlimited team blocks,Core,True,Plus,5,False,per user/month
+Notion,Productivity,Plus,2,10.0,1,0.0,0,0,30-day page history,Version Control,True,Plus,4,False,per user/month
+Notion,Productivity,Plus,2,10.0,1,0.0,0,0,Unlimited file uploads,Storage,True,Plus,3,False,per user/month
+Notion,Productivity,Plus,2,10.0,1,0.0,0,0,100 guest invites,Collaboration,False,Plus,2,False,per user/month
+Notion,Productivity,Plus,2,10.0,1,0.0,0,0,Basic Notion AI (trial only),AI,False,Plus,3,False,per user/month
+Notion,Productivity,Business,3,20.0,1,0.0,0,0,Full Notion AI access,AI,False,Business,4,False,per user/month
+Notion,Productivity,Business,3,20.0,1,0.0,0,0,90-day page history,Version Control,True,Business,4,False,per user/month
+Notion,Productivity,Business,3,20.0,1,0.0,0,0,Private teamspaces,Security,True,Business,4,False,per user/month
+Notion,Productivity,Business,3,20.0,1,0.0,0,0,SAML SSO,Security,True,Business,5,False,per user/month
+Notion,Productivity,Business,3,20.0,1,0.0,0,0,Advanced page permissions,Security,True,Business,4,False,per user/month
+Notion,Productivity,Enterprise,4,0.0,1,0.0,0,0,Unlimited page history,Version Control,True,Enterprise,4,True,per user/month
+Notion,Productivity,Enterprise,4,0.0,1,0.0,0,0,SCIM user provisioning,Security,True,Enterprise,5,True,per user/month
+Notion,Productivity,Enterprise,4,0.0,1,0.0,0,0,Audit logs,Security,True,Enterprise,5,True,per user/month
+Notion,Productivity,Enterprise,4,0.0,1,0.0,0,0,Customer success manager,Support,False,Enterprise,2,True,per user/month
+ClickUp,Productivity,Free,1,0.0,999999,0.1,0,100,Unlimited tasks,Core,True,Free,5,False,per user/month
+ClickUp,Productivity,Free,1,0.0,999999,0.1,0,100,Kanban boards,Core,True,Free,4,False,per user/month
+ClickUp,Productivity,Free,1,0.0,999999,0.1,0,100,Basic custom fields (100 uses),Customization,True,Free,3,False,per user/month
+ClickUp,Productivity,Free,1,0.0,999999,0.1,0,100,Gantt charts (100 uses),Views,True,Free,4,False,per user/month
+ClickUp,Productivity,Free,1,0.0,999999,0.1,0,100,Whiteboards (limited),Collaboration,False,Free,2,False,per user/month
+ClickUp,Productivity,Unlimited,2,7.0,999999,999.0,0,1000,Unlimited storage,Storage,True,Unlimited,3,False,per user/month
+ClickUp,Productivity,Unlimited,2,7.0,999999,999.0,0,1000,Unlimited Gantt charts,Views,True,Unlimited,4,False,per user/month
+ClickUp,Productivity,Unlimited,2,7.0,999999,999.0,0,1000,Unlimited integrations,Integrations,True,Unlimited,4,False,per user/month
+ClickUp,Productivity,Unlimited,2,7.0,999999,999.0,0,1000,Guest permissions,Collaboration,True,Unlimited,3,False,per user/month
+ClickUp,Productivity,Unlimited,2,7.0,999999,999.0,0,1000,Goal tracking,Reporting,False,Unlimited,3,False,per user/month
+ClickUp,Productivity,Business,3,12.0,999999,999.0,0,10000,Advanced automation,Automation,True,Business,5,False,per user/month
+ClickUp,Productivity,Business,3,12.0,999999,999.0,0,10000,Workload management,Resource Management,True,Business,4,False,per user/month
+ClickUp,Productivity,Business,3,12.0,999999,999.0,0,10000,Google SSO,Security,True,Business,4,False,per user/month
+ClickUp,Productivity,Business,3,12.0,999999,999.0,0,10000,Private whiteboards,Collaboration,False,Business,2,False,per user/month
+ClickUp,Productivity,Business,3,12.0,999999,999.0,0,10000,Sprint points,Development,False,Business,2,False,per user/month
+ClickUp,Productivity,Business,3,12.0,999999,999.0,0,10000,Unlimited dashboards,Reporting,True,Business,4,False,per user/month
+ClickUp,Productivity,Enterprise,4,0.0,999999,999.0,0,999999,HIPAA compliance,Security,True,Enterprise,5,True,per user/month
+ClickUp,Productivity,Enterprise,4,0.0,999999,999.0,0,999999,Enterprise API access,Development,True,Enterprise,5,True,per user/month
+ClickUp,Productivity,Enterprise,4,0.0,999999,999.0,0,999999,White labeling,Branding,False,Enterprise,1,True,per user/month
+ClickUp,Productivity,Enterprise,4,0.0,999999,999.0,0,999999,SCIM / SSO,Security,True,Enterprise,5,True,per user/month
+Asana,Productivity,Free,1,0.0,10,0.0,0,0,Unlimited tasks,Core,True,Free,5,False,per user/month
+Asana,Productivity,Free,1,0.0,10,0.0,0,0,Unlimited projects,Core,True,Free,4,False,per user/month
+Asana,Productivity,Free,1,0.0,10,0.0,0,0,List and Board views,Views,True,Free,3,False,per user/month
+Asana,Productivity,Free,1,0.0,10,0.0,0,0,Basic search,Core,True,Free,2,False,per user/month
+Asana,Productivity,Free,1,0.0,10,0.0,0,0,Mobile app,Core,True,Free,3,False,per user/month
+Asana,Productivity,Starter,2,10.99,999999,0.0,0,25000,Timeline / Gantt view,Views,True,Starter,5,False,per user/month
+Asana,Productivity,Starter,2,10.99,999999,0.0,0,25000,Custom fields,Customization,True,Starter,4,False,per user/month
+Asana,Productivity,Starter,2,10.99,999999,0.0,0,25000,Advanced search,Core,True,Starter,3,False,per user/month
+Asana,Productivity,Starter,2,10.99,999999,0.0,0,25000,Workflow automation (25k/mo),Automation,True,Starter,5,False,per user/month
+Asana,Productivity,Starter,2,10.99,999999,0.0,0,25000,Task dependencies,Core,True,Starter,4,False,per user/month
+Asana,Productivity,Starter,2,10.99,999999,0.0,0,25000,Project dashboards,Reporting,True,Starter,3,False,per user/month
+Asana,Productivity,Advanced,3,24.99,999999,0.0,0,999999,Portfolios (100 projects),Reporting,True,Advanced,5,False,per user/month
+Asana,Productivity,Advanced,3,24.99,999999,0.0,0,999999,Goal tracking,Reporting,False,Advanced,3,False,per user/month
+Asana,Productivity,Advanced,3,24.99,999999,0.0,0,999999,Workload management,Resource Management,True,Advanced,4,False,per user/month
+Asana,Productivity,Advanced,3,24.99,999999,0.0,0,999999,Advanced reporting,Reporting,True,Advanced,4,False,per user/month
+Asana,Productivity,Advanced,3,24.99,999999,0.0,0,999999,Time tracking,Reporting,True,Advanced,4,False,per user/month
+Asana,Productivity,Enterprise,4,0.0,999999,0.0,0,999999,SAML SSO,Security,True,Enterprise,5,True,per user/month
+Asana,Productivity,Enterprise,4,0.0,999999,0.0,0,999999,SCIM provisioning,Security,True,Enterprise,5,True,per user/month
+Asana,Productivity,Enterprise,4,0.0,999999,0.0,0,999999,Data residency,Security,False,Enterprise,3,True,per user/month
+Asana,Productivity,Enterprise,4,0.0,999999,0.0,0,999999,Priority support,Support,False,Enterprise,2,True,per user/month
+Monday.com,Productivity,Free,1,0.0,2,0.0,0,0,3 boards,Core,True,Free,3,False,per user/month
+Monday.com,Productivity,Free,1,0.0,2,0.0,0,0,Unlimited docs,Core,True,Free,3,False,per user/month
+Monday.com,Productivity,Free,1,0.0,2,0.0,0,0,Basic task management,Core,True,Free,4,False,per user/month
+Monday.com,Productivity,Basic,2,9.0,999999,5.0,0,0,Unlimited boards,Core,True,Basic,5,False,per user/month
+Monday.com,Productivity,Basic,2,9.0,999999,5.0,0,0,Unlimited viewers,Collaboration,True,Basic,3,False,per user/month
+Monday.com,Productivity,Basic,2,9.0,999999,5.0,0,0,Priority support,Support,False,Basic,2,False,per user/month
+Monday.com,Productivity,Standard,3,12.0,999999,20.0,250,250,Timeline / Gantt view,Views,True,Standard,5,False,per user/month
+Monday.com,Productivity,Standard,3,12.0,999999,20.0,250,250,Calendar view,Views,True,Standard,3,False,per user/month
+Monday.com,Productivity,Standard,3,12.0,999999,20.0,250,250,Automations (250/mo),Automation,True,Standard,4,False,per user/month
+Monday.com,Productivity,Standard,3,12.0,999999,20.0,250,250,Integrations (250/mo),Integrations,True,Standard,4,False,per user/month
+Monday.com,Productivity,Standard,3,12.0,999999,20.0,250,250,Guest access,Collaboration,True,Standard,3,False,per user/month
+Monday.com,Productivity,Pro,4,19.0,999999,100.0,25000,25000,Private boards,Security,True,Pro,4,False,per user/month
+Monday.com,Productivity,Pro,4,19.0,999999,100.0,25000,25000,Chart view,Reporting,False,Pro,3,False,per user/month
+Monday.com,Productivity,Pro,4,19.0,999999,100.0,25000,25000,Time tracking,Reporting,True,Pro,4,False,per user/month
+Monday.com,Productivity,Pro,4,19.0,999999,100.0,25000,25000,Formula columns,Customization,False,Pro,3,False,per user/month
+Monday.com,Productivity,Pro,4,19.0,999999,100.0,25000,25000,Workload management,Resource Management,True,Pro,4,False,per user/month
+Monday.com,Productivity,Enterprise,5,0.0,999999,999.0,250000,250000,Enterprise automation,Automation,True,Enterprise,5,True,per user/month
+Monday.com,Productivity,Enterprise,5,0.0,999999,999.0,250000,250000,Advanced security (SSO/SCIM),Security,True,Enterprise,5,True,per user/month
+Monday.com,Productivity,Enterprise,5,0.0,999999,999.0,250000,250000,Multi-level permissions,Security,True,Enterprise,5,True,per user/month
+Airtable,Productivity,Free,1,0.0,5,1.0,0,100,1000 records per base,Core,True,Free,3,False,per user/month
+Airtable,Productivity,Free,1,0.0,5,1.0,0,100,Unlimited bases,Core,True,Free,4,False,per user/month
+Airtable,Productivity,Free,1,0.0,5,1.0,0,100,Grid / Kanban / Calendar views,Views,True,Free,3,False,per user/month
+Airtable,Productivity,Free,1,0.0,5,1.0,0,100,Basic automations (100/mo),Automation,True,Free,3,False,per user/month
+Airtable,Productivity,Team,2,20.0,999999,20.0,0,25000,50000 records per base,Core,True,Team,4,False,per user/month
+Airtable,Productivity,Team,2,20.0,999999,20.0,0,25000,Gantt and timeline views,Views,True,Team,4,False,per user/month
+Airtable,Productivity,Team,2,20.0,999999,20.0,0,25000,Advanced automations (25k/mo),Automation,True,Team,5,False,per user/month
+Airtable,Productivity,Team,2,20.0,999999,20.0,0,25000,Extensions,Integrations,True,Team,3,False,per user/month
+Airtable,Productivity,Business,3,45.0,999999,20.0,0,100000,125000 records per base,Core,True,Business,4,False,per user/month
+Airtable,Productivity,Business,3,45.0,999999,20.0,0,100000,Advanced sync integrations,Integrations,True,Business,4,False,per user/month
+Airtable,Productivity,Business,3,45.0,999999,20.0,0,100000,Admin controls,Security,True,Business,4,False,per user/month
+Airtable,Productivity,Business,3,45.0,999999,20.0,0,100000,SAML SSO,Security,True,Business,5,False,per user/month
+Airtable,Productivity,Enterprise,4,0.0,999999,999.0,0,500000,Unlimited records,Core,True,Enterprise,5,True,per user/month
+Airtable,Productivity,Enterprise,4,0.0,999999,999.0,0,500000,Audit logs,Security,True,Enterprise,5,True,per user/month
+Trello,Productivity,Free,1,0.0,999999,0.0,0,250,10 boards per workspace,Core,True,Free,4,False,per user/month
+Trello,Productivity,Free,1,0.0,999999,0.0,0,250,Unlimited cards,Core,True,Free,4,False,per user/month
+Trello,Productivity,Free,1,0.0,999999,0.0,0,250,Basic automation (250/mo),Automation,True,Free,3,False,per user/month
+Trello,Productivity,Standard,2,5.0,999999,0.25,0,1000,Unlimited boards,Core,True,Standard,5,False,per user/month
+Trello,Productivity,Standard,2,5.0,999999,0.25,0,1000,Advanced checklists,Core,True,Standard,3,False,per user/month
+Trello,Productivity,Standard,2,5.0,999999,0.25,0,1000,Custom fields,Customization,True,Standard,3,False,per user/month
+Trello,Productivity,Standard,2,5.0,999999,0.25,0,1000,Saved searches,Core,False,Standard,2,False,per user/month
+Trello,Productivity,Premium,3,10.0,999999,0.25,0,999999,Calendar view,Views,True,Premium,4,False,per user/month
+Trello,Productivity,Premium,3,10.0,999999,0.25,0,999999,Timeline view,Views,True,Premium,4,False,per user/month
+Trello,Productivity,Premium,3,10.0,999999,0.25,0,999999,Dashboard view,Reporting,True,Premium,4,False,per user/month
+Trello,Productivity,Premium,3,10.0,999999,0.25,0,999999,Unlimited workspace collaborators,Collaboration,True,Premium,3,False,per user/month
+Trello,Productivity,Enterprise,4,17.5,999999,999.0,0,999999,SAML SSO,Security,True,Enterprise,5,False,per user/month
+Trello,Productivity,Enterprise,4,17.5,999999,999.0,0,999999,Admin controls,Security,True,Enterprise,4,False,per user/month
+Trello,Productivity,Enterprise,4,17.5,999999,999.0,0,999999,24/7 enterprise support,Support,False,Enterprise,2,False,per user/month
+Slack,Communication,Free,1,0.0,999999,5.0,0,0,90-day message history,Core,True,Free,5,False,per user/month
+Slack,Communication,Free,1,0.0,999999,5.0,0,0,10 app integrations,Integrations,True,Free,4,False,per user/month
+Slack,Communication,Free,1,0.0,999999,5.0,0,0,1:1 video/audio calls only,Collaboration,True,Free,5,False,per user/month
+Slack,Communication,Free,1,0.0,999999,5.0,0,0,Basic huddles (1:1 only),Collaboration,True,Free,3,False,per user/month
+Slack,Communication,Pro,2,7.25,999999,10.0,0,0,Unlimited message history,Core,True,Pro,5,False,per user/month
+Slack,Communication,Pro,2,7.25,999999,10.0,0,0,Unlimited app integrations,Integrations,True,Pro,5,False,per user/month
+Slack,Communication,Pro,2,7.25,999999,10.0,0,0,Group video/audio calls,Collaboration,True,Pro,5,False,per user/month
+Slack,Communication,Pro,2,7.25,999999,10.0,0,0,Workflow Builder (basic),Automation,True,Pro,4,False,per user/month
+Slack,Communication,Pro,2,7.25,999999,10.0,0,0,Basic AI summaries,AI,False,Pro,3,False,per user/month
+Slack,Communication,Business+,3,15.0,999999,10.0,0,0,SAML SSO,Security,True,Business+,5,False,per user/month
+Slack,Communication,Business+,3,15.0,999999,10.0,0,0,SCIM user provisioning,Security,True,Business+,5,False,per user/month
+Slack,Communication,Business+,3,15.0,999999,10.0,0,0,99.99% uptime SLA,Infrastructure,True,Business+,4,False,per user/month
+Slack,Communication,Business+,3,15.0,999999,10.0,0,0,Advanced AI features,AI,False,Business+,4,False,per user/month
+Slack,Communication,Business+,3,15.0,999999,10.0,0,0,Data exports,Compliance,True,Business+,4,False,per user/month
+Slack,Communication,Business+,3,15.0,999999,10.0,0,0,eDiscovery,Compliance,True,Business+,4,False,per user/month
+Slack,Communication,Enterprise+,4,0.0,999999,999.0,0,0,Enterprise Grid (multi-workspace),Security,True,Enterprise+,5,False,per user/month
+Slack,Communication,Enterprise+,4,0.0,999999,999.0,0,0,Enterprise AI search,AI,False,Enterprise+,4,False,per user/month
+Slack,Communication,Enterprise+,4,0.0,999999,999.0,0,0,Enterprise key management,Security,True,Enterprise+,5,False,per user/month
+Slack,Communication,Enterprise+,4,0.0,999999,999.0,0,0,Dedicated account team,Support,False,Enterprise+,2,False,per user/month
+Zoom,Communication,Free,1,0.0,999999,0.0,0,0,40-min meeting limit (groups),Core,True,Free,5,False,per user/month
+Zoom,Communication,Free,1,0.0,999999,0.0,0,0,100 participants max,Collaboration,True,Free,4,False,per user/month
+Zoom,Communication,Free,1,0.0,999999,0.0,0,0,Team chat (basic),Collaboration,True,Free,3,False,per user/month
+Zoom,Communication,Free,1,0.0,999999,0.0,0,0,Whiteboard (3 boards),Collaboration,False,Free,2,False,per user/month
+Zoom,Communication,Pro,2,13.33,999999,5.0,0,0,30-hour meeting duration,Core,True,Pro,5,False,per user/month
+Zoom,Communication,Pro,2,13.33,999999,5.0,0,0,Cloud recording (5GB),Storage,True,Pro,4,False,per user/month
+Zoom,Communication,Pro,2,13.33,999999,5.0,0,0,AI Companion (summaries),AI,False,Pro,3,False,per user/month
+Zoom,Communication,Pro,2,13.33,999999,5.0,0,0,User management (basic),Security,True,Pro,3,False,per user/month
+Zoom,Communication,Business,3,18.32,999999,5.0,0,0,300 participant meetings,Collaboration,True,Business,4,False,per user/month
+Zoom,Communication,Business,3,18.32,999999,5.0,0,0,Single sign-on (SSO),Security,True,Business,5,False,per user/month
+Zoom,Communication,Business,3,18.32,999999,5.0,0,0,Unlimited whiteboards,Collaboration,False,Business,2,False,per user/month
+Zoom,Communication,Business,3,18.32,999999,5.0,0,0,Managed domains,Security,True,Business,4,False,per user/month
+Zoom,Communication,Business,3,18.32,999999,5.0,0,0,Company branding,Branding,False,Business,2,False,per user/month
+Zoom,Communication,Enterprise,4,0.0,999999,999.0,0,0,1000 participant meetings,Collaboration,False,Enterprise,3,True,per user/month
+Zoom,Communication,Enterprise,4,0.0,999999,999.0,0,0,Unlimited cloud storage,Storage,True,Enterprise,4,True,per user/month
+Zoom,Communication,Enterprise,4,0.0,999999,999.0,0,0,Dedicated customer success,Support,False,Enterprise,2,True,per user/month
+Canva,Design,Free,1,0.0,1,5.0,0,0,Basic templates (250k+),Core,True,Free,3,False,per user/month
+Canva,Design,Free,1,0.0,1,5.0,0,0,Drag-and-drop editor,Core,True,Free,5,False,per user/month
+Canva,Design,Free,1,0.0,1,5.0,0,0,5GB storage,Storage,True,Free,3,False,per user/month
+Canva,Design,Free,1,0.0,1,5.0,0,0,Limited stock assets (free only),Media,True,Free,3,False,per user/month
+Canva,Design,Free,1,0.0,1,5.0,0,0,50 AI uses (total),AI,False,Free,2,False,per user/month
+Canva,Design,Pro,2,15.0,1,1000.0,0,0,100M+ premium stock assets,Media,True,Pro,4,False,per user/month
+Canva,Design,Pro,2,15.0,1,1000.0,0,0,Background remover,Editing,True,Pro,4,False,per user/month
+Canva,Design,Pro,2,15.0,1,1000.0,0,0,Magic Resize,Editing,True,Pro,4,False,per user/month
+Canva,Design,Pro,2,15.0,1,1000.0,0,0,Brand kit,Branding,True,Pro,4,False,per user/month
+Canva,Design,Pro,2,15.0,1,1000.0,0,0,AI tools (500 uses/mo),AI,False,Pro,3,False,per user/month
+Canva,Design,Pro,2,15.0,1,1000.0,0,0,Content scheduler,Marketing,False,Pro,2,False,per user/month
+Canva,Design,Teams,3,10.0,3,1000.0,0,0,Team shared folders,Collaboration,True,Teams,4,False,per user/month
+Canva,Design,Teams,3,10.0,3,1000.0,0,0,Brand kit controls (admin),Branding,True,Teams,4,False,per user/month
+Canva,Design,Teams,3,10.0,3,1000.0,0,0,Design approval workflows,Workflow,True,Teams,4,False,per user/month
+Canva,Design,Teams,3,10.0,3,1000.0,0,0,Admin roles and permissions,Security,True,Teams,4,False,per user/month
+Canva,Design,Enterprise,4,0.0,999999,999.0,0,0,SSO,Security,True,Enterprise,5,True,per user/month
+Canva,Design,Enterprise,4,0.0,999999,999.0,0,0,Advanced compliance,Security,True,Enterprise,4,True,per user/month
+Canva,Design,Enterprise,4,0.0,999999,999.0,0,0,Dedicated onboarding,Support,False,Enterprise,2,True,per user/month
+Figma,Design,Free,1,0.0,1,0.0,0,0,3 design files,Core,True,Free,5,False,per user/month
+Figma,Design,Free,1,0.0,1,0.0,0,0,3 FigJam boards,Core,True,Free,4,False,per user/month
+Figma,Design,Free,1,0.0,1,0.0,0,0,Unlimited personal drafts,Core,True,Free,4,False,per user/month
+Figma,Design,Free,1,0.0,1,0.0,0,0,Basic prototyping,Design,True,Free,4,False,per user/month
+Figma,Design,Free,1,0.0,1,0.0,0,0,Community plugins,Integrations,False,Free,2,False,per user/month
+Figma,Design,Professional,2,15.0,999999,0.0,0,0,Unlimited files,Core,True,Professional,5,False,per user/month
+Figma,Design,Professional,2,15.0,999999,0.0,0,0,Unlimited version history,Version Control,True,Professional,5,False,per user/month
+Figma,Design,Professional,2,15.0,999999,0.0,0,0,Team libraries,Collaboration,True,Professional,5,False,per user/month
+Figma,Design,Professional,2,15.0,999999,0.0,0,0,Advanced prototyping,Design,True,Professional,4,False,per user/month
+Figma,Design,Professional,2,15.0,999999,0.0,0,0,Shared fonts,Design,False,Professional,2,False,per user/month
+Figma,Design,Organization,3,45.0,999999,0.0,0,0,Design system management,Design,True,Organization,5,False,per user/month
+Figma,Design,Organization,3,45.0,999999,0.0,0,0,Branching and merging,Version Control,True,Organization,5,False,per user/month
+Figma,Design,Organization,3,45.0,999999,0.0,0,0,Org-wide libraries,Collaboration,True,Organization,5,False,per user/month
+Figma,Design,Organization,3,45.0,999999,0.0,0,0,Private plugins,Integrations,False,Organization,2,False,per user/month
+Figma,Design,Organization,3,45.0,999999,0.0,0,0,Centralized teams,Security,True,Organization,4,False,per user/month
+Figma,Design,Enterprise,4,90.0,999999,0.0,0,0,SSO (SAML),Security,True,Enterprise,5,False,per user/month
+Figma,Design,Enterprise,4,90.0,999999,0.0,0,0,Advanced admin controls,Security,True,Enterprise,5,False,per user/month
+Figma,Design,Enterprise,4,90.0,999999,0.0,0,0,Guest access controls,Security,True,Enterprise,4,False,per user/month
+Figma,Design,Enterprise,4,90.0,999999,0.0,0,0,Priority support,Support,False,Enterprise,2,False,per user/month
+HubSpot,CRM,Free,1,0.0,2,0.0,0,0,CRM (contact management),Core,True,Free,5,False,per account/month
+HubSpot,CRM,Free,1,0.0,2,0.0,0,0,Deal pipeline (basic),Core,True,Free,4,False,per account/month
+HubSpot,CRM,Free,1,0.0,2,0.0,0,0,Email marketing (2000 sends/mo),Marketing,True,Free,3,False,per account/month
+HubSpot,CRM,Free,1,0.0,2,0.0,0,0,Live chat widget,Marketing,False,Free,2,False,per account/month
+HubSpot,CRM,Free,1,0.0,2,0.0,0,0,Form builder,Marketing,False,Free,2,False,per account/month
+HubSpot,CRM,Free,1,0.0,2,0.0,0,0,HubSpot branding on emails,Core,True,Free,4,False,per account/month
+HubSpot,CRM,Starter,2,15.0,999999,0.0,0,0,Remove HubSpot branding,Branding,True,Starter,4,False,per account/month
+HubSpot,CRM,Starter,2,15.0,999999,0.0,0,0,1000 marketing contacts,Marketing,True,Starter,4,False,per account/month
+HubSpot,CRM,Starter,2,15.0,999999,0.0,0,0,Email automation (basic),Automation,True,Starter,5,False,per account/month
+HubSpot,CRM,Starter,2,15.0,999999,0.0,0,0,A/B testing (email),Marketing,True,Starter,4,False,per account/month
+HubSpot,CRM,Starter,2,15.0,999999,0.0,0,0,Ad management,Marketing,False,Starter,3,False,per account/month
+HubSpot,CRM,Professional,3,890.0,999999,0.0,0,0,Advanced automation,Automation,True,Professional,5,False,per account/month
+HubSpot,CRM,Professional,3,890.0,999999,0.0,0,0,Lead scoring,Sales,True,Professional,5,False,per account/month
+HubSpot,CRM,Professional,3,890.0,999999,0.0,0,0,Social media management,Marketing,False,Professional,3,False,per account/month
+HubSpot,CRM,Professional,3,890.0,999999,0.0,0,0,Custom reporting,Reporting,True,Professional,5,False,per account/month
+HubSpot,CRM,Professional,3,890.0,999999,0.0,0,0,API access (standard),Development,True,Professional,5,False,per account/month
+HubSpot,CRM,Professional,3,890.0,999999,0.0,0,0,Sales forecasting,Sales,True,Professional,4,False,per account/month
+HubSpot,CRM,Enterprise,4,3600.0,999999,0.0,0,0,Predictive lead scoring,Sales,True,Enterprise,5,False,per account/month
+HubSpot,CRM,Enterprise,4,3600.0,999999,0.0,0,0,Custom objects,Development,True,Enterprise,5,False,per account/month
+HubSpot,CRM,Enterprise,4,3600.0,999999,0.0,0,0,Advanced permissions,Security,True,Enterprise,5,False,per account/month
+HubSpot,CRM,Enterprise,4,3600.0,999999,0.0,0,0,SSO,Security,True,Enterprise,5,False,per account/month
+Mailchimp,Marketing,Free,1,0.0,1,0.0,0,0,500 contacts / 1000 sends/mo,Core,True,Free,4,False,per user/month
+Mailchimp,Marketing,Free,1,0.0,1,0.0,0,0,Email templates (basic),Core,True,Free,3,False,per user/month
+Mailchimp,Marketing,Free,1,0.0,1,0.0,0,0,Landing pages,Marketing,False,Free,2,False,per user/month
+Mailchimp,Marketing,Free,1,0.0,1,0.0,0,0,Basic reports,Reporting,True,Free,3,False,per user/month
+Mailchimp,Marketing,Free,1,0.0,1,0.0,0,0,No automation (removed Jun 2025),Automation,True,Free,5,False,per user/month
+Mailchimp,Marketing,Essentials,2,13.0,3,0.0,0,0,5000 email sends/mo (500 contacts),Core,True,Essentials,4,False,per user/month
+Mailchimp,Marketing,Essentials,2,13.0,3,0.0,0,0,A/B testing,Marketing,True,Essentials,4,False,per user/month
+Mailchimp,Marketing,Essentials,2,13.0,3,0.0,0,0,Remove Mailchimp branding,Branding,True,Essentials,3,False,per user/month
+Mailchimp,Marketing,Essentials,2,13.0,3,0.0,0,0,24/7 chat support,Support,False,Essentials,2,False,per user/month
+Mailchimp,Marketing,Standard,3,20.0,5,0.0,0,0,Advanced automations,Automation,True,Standard,5,False,per user/month
+Mailchimp,Marketing,Standard,3,20.0,5,0.0,0,0,Behavioral targeting,Marketing,True,Standard,4,False,per user/month
+Mailchimp,Marketing,Standard,3,20.0,5,0.0,0,0,Custom templates,Marketing,False,Standard,2,False,per user/month
+Mailchimp,Marketing,Standard,3,20.0,5,0.0,0,0,Retargeting ads,Marketing,False,Standard,2,False,per user/month
+Mailchimp,Marketing,Standard,3,20.0,5,0.0,0,0,Send time optimization,Marketing,False,Standard,2,False,per user/month
+Mailchimp,Marketing,Premium,4,350.0,999999,0.0,0,0,Advanced segmentation,Marketing,True,Premium,5,False,per user/month
+Mailchimp,Marketing,Premium,4,350.0,999999,0.0,0,0,Multivariate testing,Marketing,False,Premium,3,False,per user/month
+Mailchimp,Marketing,Premium,4,350.0,999999,0.0,0,0,Comparative reporting,Reporting,True,Premium,4,False,per user/month
+Mailchimp,Marketing,Premium,4,350.0,999999,0.0,0,0,Phone support,Support,False,Premium,2,False,per user/month
+Mailchimp,Marketing,Premium,4,350.0,999999,0.0,0,0,Unlimited seats,Collaboration,False,Premium,2,False,per user/month
+ChatGPT,AI Assistant,Free,1,0.0,1,0.0,0,0,GPT-4o mini access,Core,True,Free,3,False,per user/month
+ChatGPT,AI Assistant,Free,1,0.0,1,0.0,0,0,Limited GPT-4o messages (~10/5hr),Core,True,Free,5,False,per user/month
+ChatGPT,AI Assistant,Free,1,0.0,1,0.0,0,0,Web browsing (basic),Research,True,Free,3,False,per user/month
+ChatGPT,AI Assistant,Free,1,0.0,1,0.0,0,0,File uploads (limited),Core,True,Free,3,False,per user/month
+ChatGPT,AI Assistant,Free,1,0.0,1,0.0,0,0,Data may train models,Privacy,True,Free,4,False,per user/month
+ChatGPT,AI Assistant,Plus,2,20.0,1,0.0,0,0,GPT-4o full access,Core,True,Plus,5,False,per user/month
+ChatGPT,AI Assistant,Plus,2,20.0,1,0.0,0,0,Extended message limits (5x free),Core,True,Plus,5,False,per user/month
+ChatGPT,AI Assistant,Plus,2,20.0,1,0.0,0,0,o1 reasoning model access,Core,True,Plus,5,False,per user/month
+ChatGPT,AI Assistant,Plus,2,20.0,1,0.0,0,0,DALL-E image generation,Creative,False,Plus,3,False,per user/month
+ChatGPT,AI Assistant,Plus,2,20.0,1,0.0,0,0,Advanced data analysis,Core,True,Plus,4,False,per user/month
+ChatGPT,AI Assistant,Plus,2,20.0,1,0.0,0,0,Custom GPTs (create and use),Customization,False,Plus,3,False,per user/month
+ChatGPT,AI Assistant,Business,3,30.0,999999,0.0,0,0,Shared workspace,Collaboration,True,Business,4,False,per user/month
+ChatGPT,AI Assistant,Business,3,30.0,999999,0.0,0,0,Admin console,Security,True,Business,4,False,per user/month
+ChatGPT,AI Assistant,Business,3,30.0,999999,0.0,0,0,Data not used for training,Privacy,True,Business,5,False,per user/month
+ChatGPT,AI Assistant,Business,3,30.0,999999,0.0,0,0,SAML SSO + MFA,Security,True,Business,5,False,per user/month
+ChatGPT,AI Assistant,Business,3,30.0,999999,0.0,0,0,60+ app integrations,Integrations,True,Business,4,False,per user/month
+ChatGPT,AI Assistant,Business,3,30.0,999999,0.0,0,0,Unified billing,Administration,True,Business,3,False,per user/month
+ChatGPT,AI Assistant,Enterprise,4,0.0,999999,0.0,0,0,SCIM provisioning,Security,True,Enterprise,5,True,per user/month
+ChatGPT,AI Assistant,Enterprise,4,0.0,999999,0.0,0,0,Extended context window,Core,True,Enterprise,5,True,per user/month
+ChatGPT,AI Assistant,Enterprise,4,0.0,999999,0.0,0,0,Enterprise key management (EKM),Security,True,Enterprise,5,True,per user/month
+ChatGPT,AI Assistant,Enterprise,4,0.0,999999,0.0,0,0,Custom data retention policies,Compliance,True,Enterprise,5,True,per user/month
+ChatGPT,AI Assistant,Enterprise,4,0.0,999999,0.0,0,0,Dedicated support + SLA,Support,False,Enterprise,2,True,per user/month
+Claude,AI Assistant,Free,1,0.0,1,0.0,0,0,Claude Sonnet access (limited),Core,True,Free,4,False,per user/month
+Claude,AI Assistant,Free,1,0.0,1,0.0,0,0,Daily message cap (~20 msgs),Core,True,Free,5,False,per user/month
+Claude,AI Assistant,Free,1,0.0,1,0.0,0,0,File and image uploads,Core,True,Free,3,False,per user/month
+Claude,AI Assistant,Free,1,0.0,1,0.0,0,0,Web search (limited),Research,True,Free,3,False,per user/month
+Claude,AI Assistant,Free,1,0.0,1,0.0,0,0,No Projects feature,Collaboration,True,Free,4,False,per user/month
+Claude,AI Assistant,Pro,2,20.0,1,0.0,0,0,5x more usage vs free,Core,True,Pro,5,False,per user/month
+Claude,AI Assistant,Pro,2,20.0,1,0.0,0,0,Claude Opus access,Core,True,Pro,5,False,per user/month
+Claude,AI Assistant,Pro,2,20.0,1,0.0,0,0,Priority access during high traffic,Infrastructure,True,Pro,4,False,per user/month
+Claude,AI Assistant,Pro,2,20.0,1,0.0,0,0,Projects feature (organized chats),Collaboration,True,Pro,4,False,per user/month
+Claude,AI Assistant,Pro,2,20.0,1,0.0,0,0,Extended thinking mode,Core,True,Pro,4,False,per user/month
+Claude,AI Assistant,Pro,2,20.0,1,0.0,0,0,Early feature access,Core,False,Pro,2,False,per user/month
+Claude,AI Assistant,Team,3,30.0,999999,0.0,0,0,Shared team Projects,Collaboration,True,Team,5,False,per user/month
+Claude,AI Assistant,Team,3,30.0,999999,0.0,0,0,Admin controls and billing,Security,True,Team,4,False,per user/month
+Claude,AI Assistant,Team,3,30.0,999999,0.0,0,0,200k context window,Core,True,Team,5,False,per user/month
+Claude,AI Assistant,Team,3,30.0,999999,0.0,0,0,Data not used for training,Privacy,True,Team,5,False,per user/month
+Claude,AI Assistant,Team,3,30.0,999999,0.0,0,0,Pooled usage across seats,Core,True,Team,4,False,per user/month
+Claude,AI Assistant,Enterprise,4,0.0,999999,0.0,0,0,SSO (SAML),Security,True,Enterprise,5,True,per user/month
+Claude,AI Assistant,Enterprise,4,0.0,999999,0.0,0,0,SCIM provisioning,Security,True,Enterprise,5,True,per user/month
+Claude,AI Assistant,Enterprise,4,0.0,999999,0.0,0,0,Audit logs,Compliance,True,Enterprise,5,True,per user/month
+Claude,AI Assistant,Enterprise,4,0.0,999999,0.0,0,0,Custom data retention,Compliance,True,Enterprise,4,True,per user/month
+Claude,AI Assistant,Enterprise,4,0.0,999999,0.0,0,0,Dedicated account support,Support,False,Enterprise,2,True,per user/month
+Perplexity,AI Assistant,Free,1,0.0,1,0.0,0,0,Unlimited basic searches,Core,True,Free,3,False,per user/month
+Perplexity,AI Assistant,Free,1,0.0,1,0.0,0,0,5 Pro searches per day,Core,True,Free,5,False,per user/month
+Perplexity,AI Assistant,Free,1,0.0,1,0.0,0,0,Source citations,Research,True,Free,4,False,per user/month
+Perplexity,AI Assistant,Free,1,0.0,1,0.0,0,0,Basic file uploads,Core,True,Free,3,False,per user/month
+Perplexity,AI Assistant,Free,1,0.0,1,0.0,0,0,Entry-level AI models only,Core,True,Free,4,False,per user/month
+Perplexity,AI Assistant,Pro,2,20.0,1,0.0,0,0,300+ Pro searches per day,Core,True,Pro,5,False,per user/month
+Perplexity,AI Assistant,Pro,2,20.0,1,0.0,0,0,Advanced model choice (GPT-4o / Claude),Core,True,Pro,5,False,per user/month
+Perplexity,AI Assistant,Pro,2,20.0,1,0.0,0,0,Unlimited file uploads,Core,True,Pro,4,False,per user/month
+Perplexity,AI Assistant,Pro,2,20.0,1,0.0,0,0,AI image generation,Creative,False,Pro,2,False,per user/month
+Perplexity,AI Assistant,Pro,2,20.0,1,0.0,0,0,$5 monthly API credit,Development,False,Pro,2,False,per user/month
+Perplexity,AI Assistant,Enterprise Pro,3,40.0,999999,0.0,0,0,All Pro features per seat,Core,True,Enterprise Pro,5,False,per user/month
+Perplexity,AI Assistant,Enterprise Pro,3,40.0,999999,0.0,0,0,Identity provider (SSO) login,Security,True,Enterprise Pro,5,False,per user/month
+Perplexity,AI Assistant,Enterprise Pro,3,40.0,999999,0.0,0,0,Shared Spaces (team collaboration),Collaboration,True,Enterprise Pro,5,False,per user/month
+Perplexity,AI Assistant,Enterprise Pro,3,40.0,999999,0.0,0,0,Admin dashboard and audit controls,Security,True,Enterprise Pro,4,False,per user/month
+Perplexity,AI Assistant,Enterprise Pro,3,40.0,999999,0.0,0,0,Data not used for training,Privacy,True,Enterprise Pro,5,False,per user/month
+Perplexity,AI Assistant,Enterprise Pro,3,40.0,999999,0.0,0,0,SOC 2 compliance,Compliance,True,Enterprise Pro,4,False,per user/month
+Perplexity,AI Assistant,Enterprise Max,4,325.0,999999,0.0,0,0,Unlimited advanced model access,Core,True,Enterprise Max,5,False,per user/month
+Perplexity,AI Assistant,Enterprise Max,4,325.0,999999,0.0,0,0,Unlimited Labs (dashboards/apps),Core,False,Enterprise Max,3,False,per user/month
+Perplexity,AI Assistant,Enterprise Max,4,325.0,999999,0.0,0,0,Expanded storage and bandwidth,Storage,True,Enterprise Max,4,False,per user/month
+Perplexity,AI Assistant,Enterprise Max,4,325.0,999999,0.0,0,0,Priority support,Support,False,Enterprise Max,2,False,per user/month
+Gemini,AI Assistant,Free,1,0.0,1,15.0,0,0,Gemini Flash access (limited),Core,True,Free,3,False,per user/month
+Gemini,AI Assistant,Free,1,0.0,1,15.0,0,0,Basic text and image generation,Core,True,Free,4,False,per user/month
+Gemini,AI Assistant,Free,1,0.0,1,15.0,0,0,Daily query cap (soft limit),Core,True,Free,5,False,per user/month
+Gemini,AI Assistant,Free,1,0.0,1,15.0,0,0,Google app integration (basic),Integrations,True,Free,3,False,per user/month
+Gemini,AI Assistant,Free,1,0.0,1,15.0,0,0,Data used to improve Google models,Privacy,True,Free,4,False,per user/month
+Gemini,AI Assistant,AI Pro,2,19.99,1,2000.0,0,0,Gemini 2.5 Pro full access,Core,True,AI Pro,5,False,per user/month
+Gemini,AI Assistant,AI Pro,2,19.99,1,2000.0,0,0,Deep Research (advanced),Research,True,AI Pro,5,False,per user/month
+Gemini,AI Assistant,AI Pro,2,19.99,1,2000.0,0,0,2TB Google Drive storage,Storage,False,AI Pro,2,False,per user/month
+Gemini,AI Assistant,AI Pro,2,19.99,1,2000.0,0,0,Gemini in Gmail and Docs,Integrations,True,AI Pro,4,False,per user/month
+Gemini,AI Assistant,AI Pro,2,19.99,1,2000.0,0,0,NotebookLM Plus,Research,False,AI Pro,3,False,per user/month
+Gemini,AI Assistant,AI Pro,2,19.99,1,2000.0,0,0,Video generation (Veo),Creative,False,AI Pro,2,False,per user/month
+Gemini,AI Assistant,Workspace Business,3,14.0,999999,2000.0,0,0,Gemini AI in all Workspace apps,Integrations,True,Workspace Business,5,False,per user/month
+Gemini,AI Assistant,Workspace Business,3,14.0,999999,2000.0,0,0,AI meeting notes in Meet,Collaboration,True,Workspace Business,4,False,per user/month
+Gemini,AI Assistant,Workspace Business,3,14.0,999999,2000.0,0,0,Admin controls for AI usage,Security,True,Workspace Business,4,False,per user/month
+Gemini,AI Assistant,Workspace Business,3,14.0,999999,2000.0,0,0,Data not used for training,Privacy,True,Workspace Business,5,False,per user/month
+Gemini,AI Assistant,Workspace Business,3,14.0,999999,2000.0,0,0,Audit and compliance reporting,Compliance,True,Workspace Business,4,False,per user/month
+Gemini,AI Assistant,Enterprise,4,0.0,999999,999.0,0,0,Custom AI model tuning,Core,True,Enterprise,5,True,per user/month
+Gemini,AI Assistant,Enterprise,4,0.0,999999,999.0,0,0,Advanced security and DLP,Security,True,Enterprise,5,True,per user/month
+Gemini,AI Assistant,Enterprise,4,0.0,999999,999.0,0,0,eDiscovery and Vault,Compliance,True,Enterprise,5,True,per user/month
+Gemini,AI Assistant,Enterprise,4,0.0,999999,999.0,0,0,Dedicated support,Support,False,Enterprise,2,True,per user/month

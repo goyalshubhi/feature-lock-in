@@ -1,0 +1,61 @@
+company,industry,limit_type,free_tier_limit,unit,paid_tier_1_limit,paid_tier_1_name,paid_tier_2_limit,paid_tier_2_name,notes
+Notion,Productivity,file_upload_size,5,MB,999,Plus,999,Business,Free limit is 5MB per file; Plus removes limit
+Notion,Productivity,page_history_days,7,days,30,Plus,90,Business,History determines rollback capability
+Notion,Productivity,team_members,10,guests,100,Plus,unlimited,Business,Free limits collaborators to 10 guests
+Notion,Productivity,team_block_trial,1000,blocks,unlimited,Plus,unlimited,Business,Shared team spaces hit 1000-block trial
+ClickUp,Productivity,storage_mb,100,MB,999000,Unlimited,999000,Business,Free capped at 100MB total
+ClickUp,Productivity,automations_monthly,100,actions,1000,Unlimited,10000,Business,Automation actions per month
+ClickUp,Productivity,gantt_chart_uses,100,uses,unlimited,Unlimited,unlimited,Business,100 uses then blocked on free
+ClickUp,Productivity,custom_fields_uses,100,uses,unlimited,Unlimited,unlimited,Business,100 uses per workspace on free
+Asana,Productivity,team_members,10,users,unlimited,Starter,unlimited,Advanced,Free capped at 10 users total
+Asana,Productivity,automations_monthly,0,rules,25000,Starter,999999,Advanced,Zero automations on free
+Asana,Productivity,timeline_view,0,access,1,Starter,1,Advanced,Timeline completely locked on free
+Monday.com,Productivity,team_members,2,users,unlimited,Basic,unlimited,Standard,Free allows only 2 users
+Monday.com,Productivity,boards,3,boards,unlimited,Basic,unlimited,Standard,Free capped at 3 boards
+Monday.com,Productivity,automations_monthly,0,actions,0,Basic,250,Standard,Basic has zero automations
+Monday.com,Productivity,integrations_monthly,0,actions,0,Basic,250,Standard,Integrations start at Standard only
+Airtable,Productivity,records_per_base,1000,records,50000,Team,125000,Business,Free hard limit of 1000 records per base
+Airtable,Productivity,automations_monthly,100,runs,25000,Team,100000,Business,Free limit 100 automation runs
+Airtable,Productivity,storage_gb,1,GB,20,Team,20,Business,Attachment storage limit
+Trello,Productivity,boards_per_workspace,10,boards,unlimited,Standard,unlimited,Premium,Free teams hit 10-board limit fast
+Trello,Productivity,automations_monthly,250,commands,1000,Standard,999999,Premium,Butler automation run limit
+Trello,Productivity,file_size_mb,10,MB,250,Standard,250,Premium,File attachment size limit
+Slack,Communication,message_history_days,90,days,unlimited,Pro,unlimited,Business+,90-day wall is the #1 upgrade driver
+Slack,Communication,app_integrations,10,apps,unlimited,Pro,unlimited,Business+,10 app limit on free is very restrictive
+Slack,Communication,video_calls,1,participants,unlimited,Pro,unlimited,Business+,Only 1:1 calls on free
+Slack,Communication,storage_gb,5,GB,10,Pro,10,Business+,File storage limit per workspace
+Zoom,Communication,meeting_duration_min,40,minutes,1800,Pro,1800,Business,40-min cutoff for group calls on free
+Zoom,Communication,participants_max,100,participants,100,Pro,300,Business,Business unlocks 300 participants
+Zoom,Communication,cloud_recording_gb,0,GB,5,Pro,5,Business,No cloud recording on free
+Canva,Design,storage_gb,5,GB,1000,Pro,1000,Teams,Free has 5GB; Pro gives 1TB
+Canva,Design,ai_uses_total,50,uses,500,Pro,500,Teams,Free gets 50 lifetime AI uses; Pro gets 500/mo
+Canva,Design,premium_assets,0,access,unlimited,Pro,unlimited,Teams,Zero premium assets on free
+Figma,Design,design_files,3,files,unlimited,Professional,unlimited,Organization,3-file limit is the key free blocker
+Figma,Design,version_history_days,30,days,unlimited,Professional,unlimited,Organization,Free has 30-day history limit
+Figma,Design,figjam_boards,3,boards,unlimited,Professional,unlimited,Organization,3 FigJam boards on free
+HubSpot,CRM,marketing_contacts,0,contacts,1000,Starter,2500,Professional,Free has 0 marketing contacts for campaigns
+HubSpot,CRM,email_sends_monthly,2000,emails,5x_contacts,Starter,10x_contacts,Professional,Free limited to 2000 sends
+HubSpot,CRM,automation_workflows,0,workflows,1,Starter,unlimited,Professional,No workflows on free
+HubSpot,CRM,hubspot_branding,1,forced,0,Starter,0,Professional,HubSpot branding removed only on paid
+Mailchimp,Marketing,contacts,500,contacts,500,Essentials,500,Standard,Free now limited to 500 contacts (Jan 2026)
+Mailchimp,Marketing,email_sends_monthly,1000,emails,5000,Essentials,6000,Standard,Free sends limited to 1000/month
+Mailchimp,Marketing,automation_workflows,0,flows,0,Essentials,3,Standard,Automation removed from free June 2025
+Mailchimp,Marketing,users,1,users,3,Essentials,5,Standard,Free is single-user only
+ChatGPT,AI Assistant,messages_per_session,10,messages,unlimited,Plus,unlimited,Business,Free gets ~10 GPT-4o msgs per 5hr window then drops to mini
+ChatGPT,AI Assistant,model_access,gpt4o_mini,model,gpt4o_full,Plus,gpt4o_full,Business,Free limited to mini model for most usage
+ChatGPT,AI Assistant,data_privacy,trains_on_data,flag,trains_on_data,Plus,no_training,Business,Business plan required to opt out of model training
+ChatGPT,AI Assistant,workspace_seats,1,users,1,Plus,2,Business,Shared workspace requires Business plan (min 2 users)
+Claude,AI Assistant,messages_per_day,20,messages,unlimited,Pro,unlimited,Team,Free approx 20 msgs/day; Pro is 5x more usage
+Claude,AI Assistant,model_access,sonnet_limited,model,opus_full,Pro,opus_full,Team,Opus only available on Pro and above
+Claude,AI Assistant,projects_feature,0,access,1,Pro,1,Team,Projects completely locked on free tier
+Claude,AI Assistant,data_privacy,trains_on_data,flag,trains_on_data,Pro,no_training,Team,Team plan required for data-not-used-for-training guarantee
+Claude,AI Assistant,context_window_k,200,k_tokens,200,Pro,200,Team,Team gets guaranteed 200k; free may be throttled
+Perplexity,AI Assistant,pro_searches_daily,5,searches,300,Pro,unlimited,Enterprise Pro,Free gets only 5 Pro (deep) searches per day
+Perplexity,AI Assistant,model_access,basic_only,model,advanced_models,Pro,advanced_models,Enterprise Pro,Free locked to basic models; Pro unlocks GPT-4o and Claude
+Perplexity,AI Assistant,file_uploads,limited,access,unlimited,Pro,unlimited,Enterprise Pro,Free has limited file uploads
+Perplexity,AI Assistant,team_spaces,0,access,0,Pro,unlimited,Enterprise Pro,Shared Spaces only available on Enterprise Pro
+Gemini,AI Assistant,query_cap,soft_daily,limit,higher,AI Pro,unlimited,Workspace Business,Free has soft daily cap; Pro gives much higher limits
+Gemini,AI Assistant,model_access,flash_limited,model,gemini25_pro,AI Pro,gemini25_pro,Workspace Business,Free limited to Flash; Pro unlocks Gemini 2.5 Pro
+Gemini,AI Assistant,deep_research,0,access,unlimited,AI Pro,unlimited,Workspace Business,Deep Research completely locked on free
+Gemini,AI Assistant,data_privacy,trains_on_data,flag,trains_on_data,AI Pro,no_training,Workspace Business,Workspace Business required for no-training guarantee
+Gemini,AI Assistant,workspace_integration,basic,level,full,AI Pro,full,Workspace Business,Full Gmail/Docs/Sheets integration only on paid tiers

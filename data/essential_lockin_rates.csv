@@ -1,0 +1,17 @@
+company,total_essential,essential_on_free,essential_locked,essential_lock_in_rate,industry
+Monday.com,16,3,13,81.2,Productivity
+HubSpot,17,4,13,76.5,CRM
+Trello,12,3,9,75.0,Productivity
+ChatGPT,19,5,14,73.7,AI Assistant
+Claude,19,5,14,73.7,AI Assistant
+Slack,15,4,11,73.3,Communication
+ClickUp,15,4,11,73.3,Productivity
+Figma,15,4,11,73.3,Design
+Canva,14,4,10,71.4,Design
+Airtable,14,4,10,71.4,Productivity
+Asana,17,5,12,70.6,Productivity
+Zoom,10,3,7,70.0,Communication
+Gemini,16,5,11,68.8,AI Assistant
+Perplexity,16,5,11,68.8,AI Assistant
+Mailchimp,11,4,7,63.6,Marketing
+Notion,16,6,10,62.5,Productivity

@@ -1,0 +1,39 @@
+company,industry,from_tier,to_tier,price_jump_usd,feature_weight_jump,transition
+Airtable,Productivity,Free,Team,20.0,3,Free → Team
+Airtable,Productivity,Team,Business,25.0,1,Team → Business
+Asana,Productivity,Free,Starter,10.99,7,Free → Starter
+Asana,Productivity,Starter,Advanced,13.999999999999998,-4,Starter → Advanced
+Canva,Design,Free,Pro,15.0,5,Free → Pro
+Canva,Design,Pro,Teams,-5.0,-5,Pro → Teams
+ChatGPT,AI Assistant,Free,Plus,20.0,7,Free → Plus
+ChatGPT,AI Assistant,Plus,Business,10.0,0,Plus → Business
+Claude,AI Assistant,Free,Pro,20.0,5,Free → Pro
+Claude,AI Assistant,Pro,Team,10.0,-1,Pro → Team
+ClickUp,Productivity,Free,Unlimited,7.0,-1,Free → Unlimited
+ClickUp,Productivity,Unlimited,Business,5.0,4,Unlimited → Business
+Figma,Design,Free,Professional,15.0,2,Free → Professional
+Figma,Design,Professional,Organization,30.0,0,Professional → Organization
+Figma,Design,Organization,Enterprise,45.0,-5,Organization → Enterprise
+Gemini,AI Assistant,Free,AI Pro,19.99,2,Free → AI Pro
+Gemini,AI Assistant,AI Pro,Workspace Business,-5.989999999999998,1,AI Pro → Workspace Business
+HubSpot,CRM,Free,Starter,15.0,0,Free → Starter
+HubSpot,CRM,Starter,Professional,875.0,7,Starter → Professional
+HubSpot,CRM,Professional,Enterprise,2710.0,-7,Professional → Enterprise
+Mailchimp,Marketing,Free,Essentials,13.0,-4,Free → Essentials
+Mailchimp,Marketing,Essentials,Standard,7.0,2,Essentials → Standard
+Mailchimp,Marketing,Standard,Premium,330.0,1,Standard → Premium
+Monday.com,Productivity,Free,Basic,9.0,0,Free → Basic
+Monday.com,Productivity,Basic,Standard,3.0,9,Basic → Standard
+Monday.com,Productivity,Standard,Pro,7.0,-1,Standard → Pro
+Notion,Productivity,Free,Plus,10.0,-6,Free → Plus
+Notion,Productivity,Plus,Business,10.0,4,Plus → Business
+Perplexity,AI Assistant,Free,Pro,20.0,-1,Free → Pro
+Perplexity,AI Assistant,Pro,Enterprise Pro,20.0,10,Pro → Enterprise Pro
+Perplexity,AI Assistant,Enterprise Pro,Enterprise Max,285.0,-14,Enterprise Pro → Enterprise Max
+Slack,Communication,Free,Pro,7.25,5,Free → Pro
+Slack,Communication,Pro,Business+,7.75,4,Pro → Business+
+Trello,Productivity,Free,Standard,5.0,2,Free → Standard
+Trello,Productivity,Standard,Premium,5.0,2,Standard → Premium
+Trello,Productivity,Premium,Enterprise,7.5,-4,Premium → Enterprise
+Zoom,Communication,Free,Pro,13.33,1,Free → Pro
+Zoom,Communication,Pro,Business,4.99,2,Pro → Business
